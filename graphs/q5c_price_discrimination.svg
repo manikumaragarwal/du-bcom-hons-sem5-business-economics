@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" width="780" height="340" style="font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #ffffff;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#e11d48"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect width="780" height="340" fill="#ffffff" rx="10"/>
+  <text x="390.0" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Q5(c): Third-Degree Price Discrimination (MC = MR_A = MR_B)</text>
+<text x="145" y="60" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">Market A (Inelastic)</text><text x="145" y="76" text-anchor="middle" font-size="11" fill="#64748b">Higher Price P_A</text><line x1="70" y1="280" x2="240" y2="280" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow)"/><line x1="70" y1="280" x2="70" y2="90" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow)"/><line x1="70" y1="205" x2="230" y2="205" stroke="#e11d48" stroke-width="1.5" stroke-dasharray="5,4"/><line x1="70" y1="100" x2="180" y2="275" stroke="#4f46e5" stroke-width="2.5"/><line x1="70" y1="100" x2="135" y2="275" stroke="#0284c7" stroke-width="2"/><line x1="109" y1="162" x2="109" y2="280" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="70" y1="162" x2="109" y2="162" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="109" cy="162" r="4.5" fill="#4f46e5" stroke="#ffffff" stroke-width="1.5"/>
+<text x="79" y="166" font-size="12" font-weight="700" fill="#0f172a">P_A</text>
+<text x="109" y="294" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Q_A</text><text x="395" y="60" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">Market B (Elastic)</text><text x="395" y="76" text-anchor="middle" font-size="11" fill="#64748b">Lower Price P_B</text><line x1="320" y1="280" x2="490" y2="280" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow)"/><line x1="320" y1="280" x2="320" y2="90" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow)"/><line x1="320" y1="205" x2="480" y2="205" stroke="#e11d48" stroke-width="1.5" stroke-dasharray="5,4"/><line x1="320" y1="145" x2="480" y2="265" stroke="#059669" stroke-width="2.5"/><line x1="320" y1="145" x2="415" y2="265" stroke="#0284c7" stroke-width="2"/><line x1="367" y1="180" x2="367" y2="280" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="320" y1="180" x2="367" y2="180" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="367" cy="180" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<text x="337" y="184" font-size="12" font-weight="700" fill="#0f172a">P_B</text>
+<text x="367" y="294" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Q_B</text><text x="645" y="60" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">Combined Market</text><text x="645" y="76" text-anchor="middle" font-size="11" fill="#64748b">MC = MR_T</text><line x1="570" y1="280" x2="740" y2="280" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow)"/><line x1="570" y1="280" x2="570" y2="90" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arrow)"/><line x1="570" y1="205" x2="730" y2="205" stroke="#e11d48" stroke-width="1.5" stroke-dasharray="5,4"/><polyline points="570,100 610,145 725,265" fill="none" stroke="#7c3aed" stroke-width="2.2"/><line x1="570" y1="100" x2="685" y2="270" stroke="#0284c7" stroke-width="2"/><path d="M 590 245 Q 645 230 685 115" fill="none" stroke="#e11d48" stroke-width="2.5"/><line x1="641" y1="205" x2="641" y2="280" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+<circle cx="641" cy="205" r="4.5" fill="#e11d48" stroke="#ffffff" stroke-width="1.5"/>
+<text x="647" y="199" font-size="12" font-weight="700" fill="#0f172a">E</text>
+<text x="641" y="294" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Q_T</text></svg>

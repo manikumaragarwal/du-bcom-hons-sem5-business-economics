@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" style="font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #ffffff;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#4f46e5"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#e11d48"/>
+    </marker>
+    <marker id="arrow-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect width="640" height="420" fill="#ffffff" rx="10"/>
+  <text x="320.0" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Q2(c): Budget Line Shift When Px Falls from ₹60 to ₹30 (M = ₹1800)</text>
+
+  <!-- Axes -->
+  <line x1="80" y1="350" x2="590" y2="350" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="80" y1="350" x2="80" y2="55" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="68" y="366" font-size="12" font-weight="600" fill="#64748b">O</text>
+  <text x="586" y="378" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Good X (Units)</text>
+  <text x="68" y="67" text-anchor="end" font-size="12.5" font-weight="600" fill="#0f172a">Good Y (Units)</text>
+<polygon points="80,130 290,350 500,350" fill="#059669" fill-opacity="0.12"/><line x1="80" y1="130" x2="290" y2="350" stroke="#4f46e5" stroke-width="3"/><line x1="80" y1="130" x2="500" y2="350" stroke="#059669" stroke-width="3"/><line x1="295" y1="325" x2="425" y2="325" stroke="#059669" stroke-width="2" marker-end="url(#arrow-emerald)"/><text x="70" y="134" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">20</text><text x="290" y="368" text-anchor="middle" font-size="12" font-weight="700" fill="#4f46e5">30</text><text x="500" y="368" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">60</text><circle cx="80" cy="130" r="5" fill="#0f172a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="90" y="126" font-size="12" font-weight="700" fill="#0f172a">A (0, 20)</text>
+<circle cx="290" cy="350" r="5" fill="#4f46e5" stroke="#ffffff" stroke-width="1.5"/>
+<text x="280" y="338" font-size="12" font-weight="700" fill="#0f172a">B₁ (30, 0)</text>
+<circle cx="500" cy="350" r="5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<text x="506" y="338" font-size="12" font-weight="700" fill="#0f172a">B₂ (60, 0)</text>
+<rect x="330" y="70" width="275" height="90" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="345" y="92" font-size="12" font-weight="700" fill="#0f172a">Budget Line Equations</text>
+    <text x="345" y="112" font-size="11.5" fill="#4f46e5">• Initial (AB₁): 60X + 90Y = 1800 (Slope = -2/3)</text>
+    <text x="345" y="130" font-size="11.5" fill="#059669">• New (AB₂): 30X + 90Y = 1800 (Slope = -1/3)</text>
+    <text x="345" y="148" font-size="11.5" font-weight="600" fill="#059669">• Shaded area = Gain in Real Income</text></svg>
